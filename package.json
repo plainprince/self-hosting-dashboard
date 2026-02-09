@@ -1,0 +1,16 @@
+{
+  "name": "self-hosting-dashboard",
+  "version": "1.0.0",
+  "description": "Self-hosting dashboard for managing game servers with terminal, file editor, and config UI",
+  "scripts": {
+    "start": "bun server/index.js",
+    "dev": "bun --watch server/index.js"
+  },
+  "dependencies": {
+    "express": "^5",
+    "express-session": "^1",
+    "ws": "^8",
+    "bcrypt": "^5",
+    "uuid": "^11"
+  }
+}
